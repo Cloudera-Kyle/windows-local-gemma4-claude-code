@@ -1,0 +1,6 @@
+﻿# Copy to %USERPROFILE%\.wslconfig and run `wsl --shutdown` to apply
+[wsl2]
+memory=6GB
+processors=4
+swap=4GB
+networkingMode=mirrored

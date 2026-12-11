@@ -1,0 +1,8 @@
+﻿# Local secrets, backups, and runtime caches
+*.bak.*
+*.key
+*.pem
+.env
+kv-cache/
+*.gguf
+*.bin
